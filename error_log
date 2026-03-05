@@ -1,0 +1,110 @@
+[20-Mar-2025 05:48:49 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:24
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(24): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 24
+[20-Mar-2025 05:51:11 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:4
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 4
+[20-Mar-2025 05:52:55 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:4
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 4
+[20-Mar-2025 05:54:35 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:4
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 4
+[20-Mar-2025 05:54:46 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:4
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 4
+[20-Mar-2025 05:54:53 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:4
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(4): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 4
+[20-Mar-2025 05:57:50 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 05:59:15 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 05:59:18 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:29:21 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:29:46 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:29:51 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:31:54 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:32:11 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:50:25 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:7
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'karen_csyoppuan...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 7
+[20-Mar-2025 07:50:56 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'karen_csyoppuan_luminarias.luminarias' doesn't exist in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
+[20-Mar-2025 07:50:57 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'karen_csyoppuan_luminarias.luminarias' doesn't exist in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
+[20-Mar-2025 07:50:58 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'karen_csyoppuan_luminarias.luminarias' doesn't exist in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
+[20-Mar-2025 07:50:59 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'karen_csyoppuan_luminarias.luminarias' doesn't exist in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
+[20-Mar-2025 07:51:48 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'tipo' in 'field list' in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
+[20-Mar-2025 07:51:51 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'tipo' in 'field list' in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
+[20-Mar-2025 07:51:51 America/Chicago] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'tipo' in 'field list' in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php:14
+Stack trace:
+#0 /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php(14): mysqli->query('SELECT coordena...')
+#1 {main}
+  thrown in /home3/karen/luminaria.csyoppuan.com.ar/get_luminarias.php on line 14
